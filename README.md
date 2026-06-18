@@ -1,2 +1,8 @@
-# Exit-The-Maze-Game
-You are a very smart ball trying to exit a maze
+# Astray
+
+A WebGL maze game built with Three.js and Box2dWeb.
+
+
+### License
+
+I don't believe in them. You can order your bits however you please.
